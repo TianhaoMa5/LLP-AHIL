@@ -1,6 +1,6 @@
-.idea/
 __pycache__/
-data/
-dataset/
-
-
+.pytest_cache/
+.idea/
+.DS_Store
+/data/
+/outputs/
