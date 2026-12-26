@@ -10,7 +10,7 @@ All methods in the paper were compared fairly under the same experimental settin
 
 | Setting | Paper | Experiments |
 | --- | --- | --- |
-| Training steps K | 2²⁰ | One pass over the bags per epoch for 1024 epochs: 49,152 (CIFAR-10, CIFAR-100, MiniImageNet), 59,392 (Fashion-MNIST), 72,704 (SVHN) |
+| Training steps K | 2²⁰ | One pass over the bags per epoch for 1024 epochs |
 | Learning rate schedule | η = η₀ cos(7πk / 16K) | η = η₀ cos(πk / 2K) |
 | Optimizer | SGD with momentum 0.9 and weight decay | SGD with Nesterov momentum 0.9; weight decay is not applied to batch normalization parameters |
 | MiniImageNet split, per class | 80 training and 20 test images | 500 training and 100 test images |
